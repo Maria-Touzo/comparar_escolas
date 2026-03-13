@@ -8,18 +8,21 @@ class Senai {
     this.cidade = cidade;
     this.anoConstrucao = anoConstrucao;
     this.qtdeCursos = qtdeCursos;
-
     this.idade = new Date().getFullYear() - anoConstrucao;
     this.statusFuncionamento = false;
   }
 
+  /* ===== ABRIR ESCOLA ===== */
   abrirEscola() {
-    this.statusFuncionamento = true;
-  }
+      this.statusFuncionamento = true;
+    }
 
+
+/* ===== FECHAR ESCOLA ===== */
   fecharEscola() {
     this.statusFuncionamento = false;
-  }
+}
+
 
   dadosEscola(){
     /* Usamos um operador ternário para exibir o status de forma amigável  */
@@ -35,11 +38,7 @@ class Senai {
 
 /* 🚨NÃO ALTERAR A CLASSE 🚨 */
 
-
-
 /* SUGESTÃO DE LÓGICA PARA O DESENVOLVIMENTO */
-
-
 
 /* ===== OBTER ELEMENTOS ===== */
 const inputCidadeA = document.querySelectorAll(".unidade__input-unidadeA__cidade")
@@ -57,16 +56,10 @@ const inputCursosB = document.querySelectorAll(".unidade__input-unidadeB__cursos
 
 
 /* ===== INSTANCIAR ESCOLA A ===== */
-
+const escolaA = new Senai(360, 'Campinas', 1930, 500);
 
 /* ===== INSTANCIAR ESCOLA B ===== */
-
-
-/* ===== ABRIR ESCOLA ===== */
-
-
-/* ===== FECHAR ESCOLA ===== */
-
+const escolaB = new Senai(180, 'Brotas', 1992, 1000);
 
 /* ===== RELATÓRIO DE COMPARAÇÃO ===== */
 const compararEscolas = (e1, e2) => {
